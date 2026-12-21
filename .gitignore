@@ -1,0 +1,7 @@
+build/
+node_modules/
+.lock-waf*
+.env*
+__pycache__/
+/circuit-heart.pbw
+/second.png

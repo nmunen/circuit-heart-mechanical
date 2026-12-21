@@ -1,0 +1,17 @@
+{
+  "name": "circuit-heart-mechanical",
+  "author": "nmunen",
+  "version": "1.2.0",
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "Circuit Heart Mechanical",
+    "uuid": "38a9ffb2-d0f2-4bca-bc39-2ae3a11f1282",
+    "sdkVersion": "3",
+    "targetPlatforms": ["gabbro"],
+    "watchapp": {"watchface": true},
+    "resources": {"media": [
+      {"type":"bitmap","name":"DIAL","file":"images/dial.png","memoryFormat":"4BitPalette"}
+    ]}
+  }
+}
