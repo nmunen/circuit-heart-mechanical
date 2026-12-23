@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Circuit Heart Mechanical — Pebble Round 2</title>
+<meta name="description" content="Preview Circuit Heart Mechanical for Pebble Round 2. Try three circuit window sizes and read the seconds in six green lights.">
+<link rel="icon" href="small.png">
+<link rel="stylesheet" href="style.css">
+<script defer src="preview.js"></script>
+</head>
+<body>
+<header><nav class="wrap">
+ <a class="brand" href="./" aria-label="Circuit Heart">
+ <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="20" cy="20" r="18"/><path d="M2 20h10l5-10 6 20 5-10h10"/><circle cx="20" cy="20" r="13" stroke-dasharray="1 4.1"/></svg>
+ Circuit Heart</a>
+ <a class="git" href="https://github.com/nmunen/circuit-heart-mechanical">GitHub <span>↗</span></a>
+ <button id="lang" type="button">日本語</button>
+</nav></header>
+<main>
+<section class="hero">
+ <div class="wrap stage">
+  <div class="title">
+   <div class="kicker">Pebble Round 2</div>
+   <h1>Circuit Heart<br><em>Mechanical</em></h1>
+   <p data-ja="シルバーの文字盤に、青い針。6時の小窓からのぞく基板の上で、6つの緑の光が秒を刻みます。">Blue hands on a silver dial. At six o’clock, six green lights count the seconds on a miniature circuit board.</p>
+  </div>
+  <div class="display">
+   <div class="halo"></div>
+   <div class="case">
+    <img src="case.svg" alt="" width="360" height="880">
+    <div class="dial">
+     <img id="plate" src="small.png" alt="" width="260" height="260">
+     <svg id="hands" viewBox="0 0 260 260" role="img" aria-label="Live watch preview">
+      <g id="lights" fill="#55ff55"></g>
+      <g transform="translate(130 130)">
+       <g id="hour"><path d="M0 -74 6 -24 2 9 -2 9 -6 -24Z"/><path fill="#05f" d="M0 -74 6 -24 2 9 0 9Z"/></g>
+       <g id="minute"><path d="M0 -110 4 -36 2 9 -2 9 -4 -36Z"/><path fill="#05f" d="M0 -110 4 -36 2 9 0 9Z"/></g>
+       <circle r="6" fill="black"/><circle r="4" fill="#fa0"/><circle r="2" fill="black"/>
+      </g>
+     </svg>
+    </div>
+   </div>
+  </div>
+  <div class="options">
+   <fieldset><legend data-ja="小窓のサイズ">Circuit window</legend>
+    <div class="sizes">
+     <label><input type="radio" name="size" value="0" checked><span data-ja="小">Small</span></label>
+     <label><input type="radio" name="size" value="1"><span data-ja="標準">Standard</span></label>
+     <label><input type="radio" name="size" value="2"><span data-ja="大">Large</span></label>
+    </div>
+   </fieldset>
+   <a class="install" href="https://apps.repebble.com/71cf9fe021e04245955b887a"><span data-ja="Pebble Appstore で入手">Get on Pebble Appstore</span> <span aria-hidden="true">↗</span></a>
+  </div>
+ </div>
+</section>
+<section class="binary" id="seconds"><div class="wrap lower">
+ <div><div class="kicker">Binary seconds</div>
+ <h2 data-ja="6つの光で秒を読む">How to read the lights</h2>
+ <p data-ja="点灯中の数字を足すと、現在の秒数になります。毎分0秒にはすべての光が消えます。">Add the numbers under the glowing lights to get the current second. At the start of each minute all six go dark.</p></div>
+ <div class="counter">
+  <div id="bits" aria-hidden="true"></div>
+  <div class="sum"><span id="math"></span><strong id="secondsValue"></strong><span data-ja="秒">sec</span></div>
+ </div>
+</div></section>
+</main>
+<footer class="wrap"><span>Circuit Heart Mechanical &nbsp; / &nbsp; v1.3.0</span><a href="https://github.com/nmunen">nmunen ↗</a></footer>
+</body>
+</html>

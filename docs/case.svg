@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360" height="880" viewBox="-180 -440 360 880">
+<defs>
+ <linearGradient id="strap">
+  <stop stop-color="#03080e"/><stop offset=".035" stop-color="#293847"/><stop offset=".09" stop-color="#0d1823"/><stop offset=".19" stop-color="#273948"/><stop offset=".52" stop-color="#192939"/><stop offset=".86" stop-color="#111e2b"/><stop offset=".94" stop-color="#050c15"/><stop offset=".98" stop-color="#273640"/><stop offset="1" stop-color="#010409"/>
+ </linearGradient>
+ <linearGradient id="steel" x1=".1" y1=".12" x2=".9" y2=".88">
+  <stop stop-color="#fcfcf9"/><stop offset=".13" stop-color="#a0a8a9"/><stop offset=".3" stop-color="#6e777d"/><stop offset=".49" stop-color="#edece5"/><stop offset=".68" stop-color="#858e92"/><stop offset=".88" stop-color="#474f57"/><stop offset="1" stop-color="#b0b6ba"/>
+ </linearGradient>
+ <linearGradient id="lug">
+  <stop stop-color="#272e34"/><stop offset=".32" stop-color="#a0a9ad"/><stop offset=".5" stop-color="#fff"/><stop offset=".69" stop-color="#9ca3a8"/><stop offset="1" stop-color="#464e55"/>
+ </linearGradient>
+ <linearGradient id="button" x2="0" y2="1">
+  <stop stop-color="#505960"/><stop offset=".09" stop-color="#eef1ef"/><stop offset=".23" stop-color="#959ea4"/><stop offset=".68" stop-color="#636b71"/><stop offset=".9" stop-color="#333c42"/><stop offset="1" stop-color="#a2a9ab"/>
+ </linearGradient>
+ <filter id="grain"><feTurbulence baseFrequency=".67" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+ <linearGradient id="shadow" x2="0" y2="1"><stop stop-opacity=".94"/><stop offset="1" stop-opacity="0"/></linearGradient>
+ <g id="arm">
+  <path d="M56 115L72 170Q73 175 79 175L86 174Q91 173 92 166L102 106Z" fill="url(#lug)" stroke="#202628"/>
+  <path d="M77 172L82 171L92 131 86 170Z" fill="#485058"/>
+ </g>
+ <g id="ends">
+  <path d="M-75 145H75V440H-75Z" fill="url(#strap)"/>
+  <path d="M-74 155H74V440H-74Z" filter="url(#grain)" opacity=".19"/>
+  <path d="M-66 173V440M66 173V440" stroke="#02080c" stroke-width="3.5"/>
+  <path d="M-66 173V440M66 173V440" stroke="#81909a" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="7 4"/>
+  <rect x="-75" y="140" width="150" height="55" fill="url(#shadow)"/>
+  <path d="M-73 163H73" stroke="#03070a" stroke-width="3"/><path d="M-73 165H73" stroke="#3c4955"/>
+  <use xlink:href="#arm"/><use xlink:href="#arm" transform="scale(-1 1)"/>
+ </g>
+ <g id="btn"><rect x="142" y="-19" width="19" height="38" rx="4" fill="#15191b"/><rect x="147" y="-17" width="16" height="34" rx="3" fill="url(#button)"/><path d="M161 -15V15" stroke="#fff" opacity=".45"/></g>
+</defs>
+<use xlink:href="#ends"/><use xlink:href="#ends" transform="scale(1 -1)"/>
+<use xlink:href="#btn"/><use xlink:href="#btn" transform="rotate(25)"/><use xlink:href="#btn" transform="rotate(-25)"/><use xlink:href="#btn" transform="rotate(180)"/>
+<circle r="155" fill="url(#button)" stroke="#11181b"/>
+<circle r="153.5" fill="url(#steel)" stroke="#e7edf0" stroke-width=".55"/>
+<circle r="149" fill="url(#button)" stroke="#606970" stroke-width=".7"/>
+<circle r="147" fill="#07090c" stroke="#16191d" stroke-width="2"/>
+<circle r="145" fill="#0b0d10" stroke="#373b3e" stroke-width=".65"/>
+<circle r="133" fill="#010205"/>
+</svg>
